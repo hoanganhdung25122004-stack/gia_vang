@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-11-29 16:02:18 GMT+7",
-    "updated_date_display": "29/11/2026 16:02",
-    "next_scheduled_update": "29/11/2026 22:30 GMT+7",
+    "updated_at": "2026-11-30 04:24:59 GMT+7",
+    "updated_date_display": "30/11/2026 04:24",
+    "next_scheduled_update": "30/11/2026 10:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 157,
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-11-27",
-          "timestamp": "2026-11-29 09:02:18",
+          "timestamp": "2026-11-29 21:24:59",
           "prices": {
             "xau_usd": 3668.5,
             "sjc": 136.0,
@@ -2226,9 +2226,9 @@
     {
       "id": "evt_2026-11-20",
       "date": "2026-11-20",
-      "timestamp_display": "21/11/2026 10:19 GMT+7",
+      "timestamp_display": "21/11/2026 15:00 GMT+7",
       "title": "Giá vàng hôm nay 21.11: Giảm mạnh, kịch bản lạc quan khó xuất hiện — Áp lực điều chỉnh kéo giá vàng giảm -4.62% về $3,515.4/oz (SJC: 129.39 tr/lượng)",
-      "summary": "Ghi nhận lúc 21/11/2026 10:19 GMT+7 từ Laodong.vn. Kết thúc phiên 2026-11-20, giá vàng thế giới (XAU/USD) đóng cửa tại $3,515.40/oz (-4.62%), vàng miếng SJC niêm yết 129.39 triệu/lượng (-3.65%) và Nhẫn 9999 ở mức 129.51 triệu/lượng (DXY 103.81 (-0.09%) | Lợi suất US10Y 4.91% (-2.77%)).",
+      "summary": "Ghi nhận lúc 21/11/2026 15:00 GMT+7 từ Laodong.vn. Kết thúc phiên 2026-11-20, giá vàng thế giới (XAU/USD) đóng cửa tại $3,515.40/oz (-4.62%), vàng miếng SJC niêm yết 129.39 triệu/lượng (-3.65%) và Nhẫn 9999 ở mức 129.51 triệu/lượng (DXY 103.81 (-0.09%) | Lợi suất US10Y 4.91% (-2.77%)).",
       "category": "Tin tức Vàng Việt Nam & Quốc tế",
       "source": "Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0tkdHAwVE5EUzZBcEpwMi1RNE5XcGN3N1EzdEdQWklFbFo1ZDhkZEJuRTJJcXNZaTNfaGJJcjE2SkFiNllTb1d3Q1BMdkNFV0lseWxSdUNYTlRDdV9USUx1T1NERmtWTWdFZlMwODhpaVFURUlwdTBkMml5Wm5kYnBnem1CQllKa01XOE1meUpmV3VKTGRfYkRvWjMwN29PWlFacmxFX1BiclpYSVE?oc=5",
