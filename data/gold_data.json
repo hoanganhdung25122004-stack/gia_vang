@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-12-06 16:09:28 GMT+7",
-    "updated_date_display": "06/12/2026 16:09",
-    "next_scheduled_update": "06/12/2026 22:30 GMT+7",
+    "updated_at": "2026-12-07 04:25:24 GMT+7",
+    "updated_date_display": "07/12/2026 04:25",
+    "next_scheduled_update": "07/12/2026 10:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 160,
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-12-04",
-          "timestamp": "2026-12-06 09:09:28",
+          "timestamp": "2026-12-06 21:25:24",
           "prices": {
             "xau_usd": 3783.3,
             "sjc": 138.0,
@@ -2157,12 +2157,12 @@
     {
       "id": "evt_2026-12-03",
       "date": "2026-12-03",
-      "timestamp_display": "03/12/2026 (Đóng cửa phiên Mỹ COMEX)",
-      "title": "Lực mua kỹ thuật & nhu cầu tích trữ đẩy giá vàng thế giới tăng +2.48% lên mốc $3,770.9/oz (SJC: 137.08 tr/lượng)",
-      "summary": "Lực cầu bắt đáy và mua ròng từ các quỹ định lượng giúp giá vàng tăng từ vùng đáy $3,662.9 lên đóng cửa tại $3,770.90/oz; vàng nhẫn 9999 giao dịch ở mức 136.98 triệu/lượng. Cùng phiên, giá dầu thô WTI biến động -3.02% ($84.36/thùng).",
-      "category": "Dòng tiền & Động lượng Kỹ thuật",
-      "source": "Yahoo Finance / COMEX Quantitative Attribution",
-      "url": "",
+      "timestamp_display": "03/12/2026 05:30 GMT+7",
+      "title": "Giá vàng hôm nay (3-12): Tiếp tục giảm — Giá vàng thế giới hồi phục +2.48% lên $3,770.9/oz (SJC: 137.08 tr/lượng)",
+      "summary": "Ghi nhận lúc 03/12/2026 05:30 GMT+7 từ Báo Quân đội nhân dân. Kết thúc phiên 2026-12-03, giá vàng thế giới (XAU/USD) đóng cửa tại $3,770.90/oz (+2.48%), vàng miếng SJC niêm yết 137.08 triệu/lượng (+2.98%) và Nhẫn 9999 ở mức 136.98 triệu/lượng (DXY 105.04 (+0.19%) | Lợi suất US10Y 5.08% (+0.00%)).",
+      "category": "Tin tức Vàng Việt Nam & Quốc tế",
+      "source": "Báo Quân đội nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLW5nR0k2MG5mNGdwZ2RYbEE0THhRbk5CLUNUdXVaSVpTREVVbWxEd3FIN0VsbDl3VzJpZEZoM0FYZzhweS1VSVh3UW5nc1E2aEc4SjZRS29oTDlueFl5NDR2Y3NEWFktUTBvLUdybjROYlNmRF93SHQtTWpNUklVdnR2bFVDQQ?oc=5",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
@@ -2175,7 +2175,7 @@
       "sjc_change_pct": 2.98,
       "ring_price": 136.98,
       "is_verified_milestone": false,
-      "is_live_news": false
+      "is_live_news": true
     },
     {
       "id": "evt_2026-12-02",
@@ -2226,12 +2226,12 @@
     {
       "id": "evt_2026-11-30",
       "date": "2026-11-30",
-      "timestamp_display": "30/11/2026 13:40 GMT+7",
-      "title": "Giá vàng hôm nay (chiều 30-11): Vàng nhẫn Phú Quý tăng giá, vàng miếng SJC đi ngang — Giá vàng thế giới hồi phục +0.72% lên $3,665.8/oz (SJC: 131.75 tr/lượng)",
-      "summary": "Ghi nhận lúc 30/11/2026 13:40 GMT+7 từ Báo Quân đội nhân dân. Kết thúc phiên 2026-11-30, giá vàng thế giới (XAU/USD) đóng cửa tại $3,665.80/oz (+0.72%), vàng miếng SJC niêm yết 131.75 triệu/lượng (+0.71%) và Nhẫn 9999 ở mức 131.87 triệu/lượng (DXY 104.39 (+0.37%) | Lợi suất US10Y 4.92% (-0.40%)).",
+      "timestamp_display": "30/11/2026 06:44 GMT+7",
+      "title": "Giá vàng hôm nay (30-11): Đi ngang — Giá vàng thế giới hồi phục +0.72% lên $3,665.8/oz (SJC: 131.75 tr/lượng)",
+      "summary": "Ghi nhận lúc 30/11/2026 06:44 GMT+7 từ Báo Quân đội nhân dân. Kết thúc phiên 2026-11-30, giá vàng thế giới (XAU/USD) đóng cửa tại $3,665.80/oz (+0.72%), vàng miếng SJC niêm yết 131.75 triệu/lượng (+0.71%) và Nhẫn 9999 ở mức 131.87 triệu/lượng (DXY 104.39 (+0.37%) | Lợi suất US10Y 4.92% (-0.40%)).",
       "category": "Tin tức Vàng Việt Nam & Quốc tế",
       "source": "Báo Quân đội nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcE5hanQ0S2EyTV9IOFpHZFdmWmhBQVN6NEpxY0tqYUtkV2dOeTN6LXVVNnhiRDVFVnJQTFZldzd3eUZobmozbjRYU05XRUp5VGZPakhkS3lPSHhtejQ0Zk1HdkpyeGcwSXRSeURxREFGS1pucG96MGhHWE5YNzdVZVdPdWpxbEE5X3JPNzYxMkNBOGdYdmh2TzRMVlpVR1V2ZHo0cWd1MjhsTmVWVFFGbEZMeW9BaE9MOGE4bkx4aGU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEV6Q0VlWUw2a1hKU2JIVHBoS3k1ekJEaFBiR052dklyMHdWd0JyV2gtVXR5VzB5WkNhT1NlLXNoTnN4R3pLMHl3dEJxVmRHRW9HQzlXNXhrQTZxWjNnQnNJTHFCS3lsblpmR0ZSZVlrcUsxcHpWUE1tdlVFQ2dOMw?oc=5",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
@@ -2295,12 +2295,12 @@
     {
       "id": "evt_2026-11-24",
       "date": "2026-11-24",
-      "timestamp_display": "24/11/2026 15:00 GMT+7",
-      "title": "Giá vàng ngày 25/11: Trong nước, thế giới tiếp tục giảm sâu — Áp lực điều chỉnh kéo giá vàng giảm -2.45% về $3,561.9/oz (SJC: 127.97 tr/lượng)",
-      "summary": "Ghi nhận lúc 24/11/2026 15:00 GMT+7 từ Báo Nhân Dân điện tử. Kết thúc phiên 2026-11-24, giá vàng thế giới (XAU/USD) đóng cửa tại $3,561.90/oz (-2.45%), vàng miếng SJC niêm yết 127.97 triệu/lượng (-2.08%) và Nhẫn 9999 ở mức 128.27 triệu/lượng (DXY 103.81 (-0.49%) | Lợi suất US10Y 4.90% (-0.41%)).",
-      "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDBpQ3plZ2lzcm1Yak5YQzZtaC1WeC1KaDBkUUlILUV0eDlCN1QwMGF3NHBCTl9WSm5RQnFnQk1GdVcwdGlDVEZGVXZkWFNIdVRReExaRzFqbkdFUzJkWTM3a0tRVkJXY1FnZGdMdTBmUzFlSnNBNFdQVDZVMEF4OE5fNndyZXFtY194SW54SDBrdkxEX2dn?oc=5",
+      "timestamp_display": "24/11/2026 (Đóng cửa phiên Mỹ COMEX)",
+      "title": "Áp lực chốt lời ngắn hạn trên sàn COMEX kéo giá vàng điều chỉnh -2.45% về mức $3,561.9/oz",
+      "summary": "Các quỹ đầu cơ thực hiện hóa lợi nhuận sau nhịp tăng trước đó khiến XAU/USD dao động trong biên độ $3,545.4 – $3,676.7/oz và đóng cửa giảm 2.45%. Cùng phiên, giá dầu thô WTI biến động +2.35% ($82.05/thùng).",
+      "category": "Chốt lời & Điều chỉnh Kỹ thuật",
+      "source": "Yahoo Finance / COMEX Quantitative Attribution",
+      "url": "",
       "direction": "down",
       "direction_label": "Tác động Giảm giá",
       "color_code": "#f43f5e",
@@ -2313,17 +2313,17 @@
       "sjc_change_pct": -2.08,
       "ring_price": 128.27,
       "is_verified_milestone": false,
-      "is_live_news": true
+      "is_live_news": false
     },
     {
       "id": "evt_2026-11-23",
       "date": "2026-11-23",
-      "timestamp_display": "23/11/2026 15:00 GMT+7",
-      "title": "Giá vàng ngày 24/11: Tăng trở lại sau đợt bán tháo — Giá vàng thế giới hồi phục +3.87% lên $3,651.4/oz (SJC: 130.69 tr/lượng)",
-      "summary": "Ghi nhận lúc 23/11/2026 15:00 GMT+7 từ Báo Nhân Dân điện tử. Kết thúc phiên 2026-11-23, giá vàng thế giới (XAU/USD) đóng cửa tại $3,651.40/oz (+3.87%), vàng miếng SJC niêm yết 130.69 triệu/lượng (+3.55%) và Nhẫn 9999 ở mức 131.03 triệu/lượng (DXY 104.32 (+0.49%) | Lợi suất US10Y 4.92% (+0.20%)).",
-      "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2xXTnA3TjdRU1pkSUxrQXp4eEFwVERiVl8tWWhXM3kwNHJmcm13ZGhETHFfTXN5LXBpZW80YVNzajNQV2Z3SDlwSlpMcWZiQXpkS0Q3QmFuOXljeFAtczVWUkhQVE51aEFpWVJHei1DN0lFM2JaTzNzdUNPeGk0SjBDeURaVTB0MWRFSQ?oc=5",
+      "timestamp_display": "23/11/2026 (Đóng cửa phiên Mỹ COMEX)",
+      "title": "Lực mua kỹ thuật & nhu cầu tích trữ đẩy giá vàng thế giới tăng +3.87% lên mốc $3,651.4/oz (SJC: 130.69 tr/lượng)",
+      "summary": "Lực cầu bắt đáy và mua ròng từ các quỹ định lượng giúp giá vàng tăng từ vùng đáy $3,552.3 lên đóng cửa tại $3,651.40/oz; vàng nhẫn 9999 giao dịch ở mức 131.03 triệu/lượng. Cùng phiên, giá dầu thô WTI biến động -4.54% ($80.17/thùng).",
+      "category": "Dòng tiền & Động lượng Kỹ thuật",
+      "source": "Yahoo Finance / COMEX Quantitative Attribution",
+      "url": "",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
@@ -2336,7 +2336,7 @@
       "sjc_change_pct": 3.55,
       "ring_price": 131.03,
       "is_verified_milestone": false,
-      "is_live_news": true
+      "is_live_news": false
     },
     {
       "id": "evt_2026-11-20",
