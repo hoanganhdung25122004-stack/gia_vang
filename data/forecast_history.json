@@ -430,62 +430,62 @@
     },
     {
       "date": "2026-12-10",
-      "timestamp": "2026-12-10 09:39:37",
+      "timestamp": "2026-12-10 22:58:55",
       "prices": {
-        "xau_usd": 3786.5,
+        "xau_usd": 3772.7,
         "sjc": 136.5,
         "ring_9999": 136.3
       },
-      "macro_score": 77.5,
-      "dominant_driver": "Chính sách Lãi suất FED & Lợi suất Trái phiếu Mỹ 10Y",
+      "macro_score": 18.9,
+      "dominant_driver": "Căng thẳng Địa chính trị & Lực mua Ròng từ Ngân hàng Trung ương",
       "horizons_overview": {
         "1_week": {
           "title": "1 Tuần (7 Ngày)",
-          "bullish_prob": 53,
-          "base_prob": 36,
-          "bearish_prob": 11,
-          "bullish_target_xau": "$3,832 – 3,893 / oz",
-          "base_target_xau": "$3,756 – 3,832 / oz"
+          "bullish_prob": 44,
+          "base_prob": 38,
+          "bearish_prob": 18,
+          "bullish_target_xau": "$3,818 – 3,878 / oz",
+          "base_target_xau": "$3,743 – 3,818 / oz"
         },
         "1_month": {
           "title": "1 Tháng (30 Ngày)",
-          "bullish_prob": 56,
-          "base_prob": 32,
-          "bearish_prob": 12,
-          "bullish_target_xau": "$3,881 – 4,014 / oz",
-          "base_target_xau": "$3,730 – 3,881 / oz"
+          "bullish_prob": 48,
+          "base_prob": 34,
+          "bearish_prob": 18,
+          "bullish_target_xau": "$3,867 – 3,999 / oz",
+          "base_target_xau": "$3,716 – 3,867 / oz"
         },
         "3_months": {
           "title": "3 Tháng (1 Quý / 90 Ngày)",
-          "bullish_prob": 59,
-          "base_prob": 30,
-          "bearish_prob": 11,
-          "bullish_target_xau": "$3,957 – 4,184 / oz",
-          "base_target_xau": "$3,711 – 3,957 / oz"
+          "bullish_prob": 51,
+          "base_prob": 31,
+          "bearish_prob": 18,
+          "bullish_target_xau": "$3,942 – 4,169 / oz",
+          "base_target_xau": "$3,697 – 3,942 / oz"
         },
         "6_months": {
           "title": "6 Tháng (Nửa Năm / 180 Ngày)",
-          "bullish_prob": 62,
-          "base_prob": 28,
-          "bearish_prob": 10,
-          "bullish_target_xau": "$4,052 – 4,392 / oz",
-          "base_target_xau": "$3,730 – 4,033 / oz"
+          "bullish_prob": 55,
+          "base_prob": 29,
+          "bearish_prob": 16,
+          "bullish_target_xau": "$4,037 – 4,376 / oz",
+          "base_target_xau": "$3,716 – 4,018 / oz"
         },
         "1_year": {
           "title": "1 Năm (12 Tháng / 365 Ngày)",
-          "bullish_prob": 65,
-          "base_prob": 26,
-          "bearish_prob": 9,
-          "bullish_target_xau": "$4,241 – 4,733 / oz",
-          "base_target_xau": "$3,938 – 4,241 / oz"
+          "bullish_prob": 60,
+          "base_prob": 27,
+          "bearish_prob": 13,
+          "bullish_target_xau": "$4,225 – 4,716 / oz",
+          "base_target_xau": "$3,924 – 4,225 / oz"
         },
         "3_5_years": {
           "title": "3 – 5 Năm (Siêu Chu Kỳ Dài Hạn)",
-          "bullish_prob": 70,
-          "base_prob": 22,
-          "bearish_prob": 8,
-          "bullish_target_xau": "$4,620 – 5,604 / oz",
-          "base_target_xau": "$4,165 – 4,620 / oz"
+          "bullish_prob": 67,
+          "base_prob": 23,
+          "bearish_prob": 10,
+          "bullish_target_xau": "$4,603 – 5,584 / oz",
+          "base_target_xau": "$4,150 – 4,603 / oz"
         }
       }
     }
