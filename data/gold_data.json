@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-12-12 17:14:09 GMT+7",
-    "updated_date_display": "12/12/2026 17:14",
-    "next_scheduled_update": "12/12/2026 23:30 GMT+7",
+    "updated_at": "2026-12-13 12:19:14 GMT+7",
+    "updated_date_display": "13/12/2026 12:19",
+    "next_scheduled_update": "13/12/2026 18:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 164,
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-12-11",
-          "timestamp": "2026-12-12 10:14:09",
+          "timestamp": "2026-12-13 05:19:14",
           "prices": {
             "xau_usd": 3743.7,
             "sjc": 136.0,
@@ -2134,12 +2134,12 @@
     {
       "id": "evt_2026-12-11",
       "date": "2026-12-11",
-      "timestamp_display": "11/12/2026 11:20 GMT+7",
-      "title": "Giá vàng ngày 11/12: Trong nước, thế giới đồng loạt giảm mạnh sau khi FED tăng lãi suất — Áp lực điều chỉnh kéo giá vàng giảm -0.06% về $3,743.7/oz (SJC: 136.00 tr/lượng)",
-      "summary": "Ghi nhận lúc 11/12/2026 11:20 GMT+7 từ Báo Nhân Dân điện tử. Kết thúc phiên 2026-12-11, giá vàng thế giới (XAU/USD) đóng cửa tại $3,743.70/oz (-0.06%), vàng miếng SJC niêm yết 136.00 triệu/lượng (+1.07%) và Nhẫn 9999 ở mức 135.80 triệu/lượng (DXY 105.51 (-0.15%) | Lợi suất US10Y 4.88% (-1.01%)).",
+      "timestamp_display": "12/12/2026 06:05 GMT+7",
+      "title": "Cập nhật giá vàng sáng 12.12: Vàng thế giới phục hồi, trong nước đỏ sàn giao dịch — Áp lực điều chỉnh kéo giá vàng giảm -0.06% về $3,743.7/oz (SJC: 136.00 tr/lượng)",
+      "summary": "Ghi nhận lúc 12/12/2026 06:05 GMT+7 từ Laodong.vn. Kết thúc phiên 2026-12-11, giá vàng thế giới (XAU/USD) đóng cửa tại $3,743.70/oz (-0.06%), vàng miếng SJC niêm yết 136.00 triệu/lượng (+1.07%) và Nhẫn 9999 ở mức 135.80 triệu/lượng (DXY 105.51 (-0.15%) | Lợi suất US10Y 4.88% (-1.01%)).",
       "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzJUemhWZmN6VXZicHpXZHc5MnlCZE9jb2VnX2dmaTZjNzdVaklRMmc2dWJtcV94SlVtdGpUMl9MTzdOdmlHY1d6b1VkajlwVzJPVUp0aWJCMkpLSG55eXFSYmhHalBKM05wN0tpdlhpNmJzS2F2MjlMSzVUU1A4YS1YVGJqN3ZINGdBTVhmY0M1bHdUbTk5UmV4clZlX1o2bXJ6RERZWktxRVVGM1JNNGhQQXZNZHEyanlLZw?oc=5",
+      "source": "Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkY5bWlmSzdZUTVaRUlZX3lzQTRHakw2ZHo5Q0NReG82SnY1aC1SQWhXZml4Y1R5bXVKeENjVkpDbWJKbzhaLVFfUDZpMVNXWW9nUjgxcndjMzU5dzVBRzF2cEhIOE1CYkN5LWtJVWM2YzdoWlpxN0lNMng3QXA0V1F2Wmp2MHBkYjZtdGxURzd0c0FqRktpWnZGcVh1WUtjTVBwV0gxTmFOVzBwR0oxQ21LMlNOalp4MG5NRzY4MDFCUQ?oc=5",
       "direction": "down",
       "direction_label": "Tác động Giảm giá",
       "color_code": "#f43f5e",
@@ -2157,12 +2157,12 @@
     {
       "id": "evt_2026-12-10",
       "date": "2026-12-10",
-      "timestamp_display": "10/12/2026 09:59 GMT+7",
-      "title": "Giá vàng hôm nay 10.12: Vàng nhẫn tăng giá, thế giới kiểm tra ngưỡng kháng cự — Áp lực điều chỉnh kéo giá vàng giảm -1.47% về $3,745.8/oz (SJC: 134.56 tr/lượng)",
-      "summary": "Ghi nhận lúc 10/12/2026 09:59 GMT+7 từ Laodong.vn. Kết thúc phiên 2026-12-10, giá vàng thế giới (XAU/USD) đóng cửa tại $3,745.80/oz (-1.47%), vàng miếng SJC niêm yết 134.56 triệu/lượng (-1.39%) và Nhẫn 9999 ở mức 134.45 triệu/lượng (DXY 105.67 (+0.97%) | Lợi suất US10Y 4.93% (-0.20%)).",
+      "timestamp_display": "10/12/2026 13:30 GMT+7",
+      "title": "Giá vàng SJC, vàng nhẫn 9999 chiều ngày 10/12",
+      "summary": "Ghi nhận lúc 10/12/2026 13:30 GMT+7 từ CafeF. Kết thúc phiên 2026-12-10, giá vàng thế giới (XAU/USD) đóng cửa tại $3,745.80/oz (-1.47%), vàng miếng SJC niêm yết 134.56 triệu/lượng (-1.39%) và Nhẫn 9999 ở mức 134.45 triệu/lượng (DXY 105.67 (+0.97%) | Lợi suất US10Y 4.93% (-0.20%)).",
       "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblcxMnltYlJpX0JTWS1XZ0c0SExteGl0RS1NUFNaUm9aTldZZThuTDZKVkRXVllXMDd1cjd6Skd2NWs5WjQxazBHNHViTmlUNTFLRnJPOHlwZzBzRmFwaFNwOXdvanZDY2UySkp5TGNUX1ZDVGZsd0Z2Q0lEd0I4Vk1kZUxUblZkTHVVLUZQMXZXdG1DdThzU3Bfekx5d3hvTjJlYjRfX0FSdTBNWGpwN3J5Z28xRTNKQzk3eA?oc=5",
+      "source": "CafeF",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWFSVFFla2NmSHBPak5OYWxlNHJVRlp1N0x1Wk5GT3Qxa1VLMEM5SnVJSTFBM09Sc1lJb3ExOXNwZk83RnhTSDdGeFQzVlNMVHctbXpwUGJiMllpMVpCY2NwWHB2Zk9RUHZ1YWVJa3M0aFU4MTRjNEx0THQ4SllLRUQyT0dDbUE1MXBQWU9Jek9KbkVsMi1WQUhTSTZQQkFyMTF1UVpFbjNreFpfMnduZDVtb3l3WVQwMVUzWVo1WkI1QQ?oc=5",
       "direction": "down",
       "direction_label": "Tác động Giảm giá",
       "color_code": "#f43f5e",
@@ -2226,12 +2226,12 @@
     {
       "id": "evt_2026-12-04",
       "date": "2026-12-04",
-      "timestamp_display": "04/12/2026 13:47 GMT+7",
-      "title": "Giá vàng hôm nay 4/12: Đảo chiều, vàng SJC giảm 2 triệu đồng/lượng — Giá vàng thế giới hồi phục +0.33% lên $3,783.3/oz (SJC: 136.81 tr/lượng)",
-      "summary": "Ghi nhận lúc 04/12/2026 13:47 GMT+7 từ Báo VietNamNet. Kết thúc phiên 2026-12-04, giá vàng thế giới (XAU/USD) đóng cửa tại $3,783.30/oz (+0.33%), vàng miếng SJC niêm yết 136.81 triệu/lượng (+0.65%) và Nhẫn 9999 ở mức 136.99 triệu/lượng (DXY 104.90 (-0.13%) | Lợi suất US10Y 5.02% (-1.18%)).",
-      "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo VietNamNet",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGkxeXRPT2JKTERoQ0NQc0w2VmJDNDEtcU9ST3k3cTl2am9MRUdNSGJKUHRHZmFXajFDb2JVMDJOa1ZFZlBRanBOQ215UHVsWDBZRTdkMmh6bmdiWDRSY1NGSlk2aEF2bm5TMVJTZ2tpckdHQVhoOUFaX05xanZsdGlhUENrclRXM2s5Zk9Vd0JHNHJZeTFYbTBxREZ6MkE?oc=5",
+      "timestamp_display": "04/12/2026 (Đóng cửa phiên Mỹ COMEX)",
+      "title": "Lợi suất TPCP Mỹ 10Y giảm mạnh (-1.18% về 5.02%), kích hoạt lực mua đẩy giá vàng tăng +0.33% lên $3,783.3/oz",
+      "summary": "Sự sụt giảm của lợi suất trái phiếu kho bạc Mỹ kỳ hạn 10 năm xuống 5.02% làm giảm chi phí cơ hội nắm giữ kim loại quý, thu hút dòng vốn tổ chức mua vào hợp đồng tương lai vàng COMEX.",
+      "category": "Lãi suất & Trái phiếu Mỹ",
+      "source": "Yahoo Finance / COMEX Quantitative Attribution",
+      "url": "",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
@@ -2244,7 +2244,7 @@
       "sjc_change_pct": 0.65,
       "ring_price": 136.99,
       "is_verified_milestone": false,
-      "is_live_news": true
+      "is_live_news": false
     },
     {
       "id": "evt_2026-12-03",
@@ -19739,7 +19739,7 @@
         "high": 3763.1,
         "low": 3662.3,
         "close": 3743.7,
-        "volume": 173549,
+        "volume": 123580,
         "ma20": 3716.77,
         "ma50": 3940.01,
         "ma200": 4348.63
