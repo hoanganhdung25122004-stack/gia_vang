@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "updated_at": "2026-12-19 13:41:50 GMT+7",
-    "updated_date_display": "19/12/2026 13:41",
-    "next_scheduled_update": "19/12/2026 19:30 GMT+7",
+    "updated_at": "2026-12-19 20:28:20 GMT+7",
+    "updated_date_display": "19/12/2026 20:28",
+    "next_scheduled_update": "20/12/2026 02:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
-    "total_events_tracked": 162,
+    "total_events_tracked": 163,
     "history_range": "2021-12-20 -> 2026-12-18",
     "data_sources": [
       "Yahoo Finance Global (GC=F, XAUUSD, DXY, ^TNX, ^VIX, CL=F)",
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-12-18",
-          "timestamp": "2026-12-19 06:41:50",
+          "timestamp": "2026-12-19 13:28:20",
           "prices": {
             "xau_usd": 3677.9,
             "sjc": 135.5,
@@ -2226,12 +2226,12 @@
     {
       "id": "evt_2026-12-14",
       "date": "2026-12-14",
-      "timestamp_display": "14/12/2026 17:17 GMT+7",
-      "title": "Chốt giá vàng hôm nay 14/12/2026: SJC, nhẫn trơn 9999 DOJI BTMC Phú Quý thứ Hai — Áp lực điều chỉnh kéo giá vàng giảm -1.45% về $3,689.6/oz (SJC: 134.59 tr/lượng)",
-      "summary": "Ghi nhận lúc 14/12/2026 17:17 GMT+7 từ Báo Lâm Đồng. Kết thúc phiên 2026-12-14, giá vàng thế giới (XAU/USD) đóng cửa tại $3,689.60/oz (-1.45%), vàng miếng SJC niêm yết 134.59 triệu/lượng (-0.80%) và Nhẫn 9999 ở mức 134.71 triệu/lượng (DXY 105.92 (+0.39%) | Lợi suất US10Y 4.86% (-0.41%)).",
-      "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Lâm Đồng",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1lWQjdyVjV2MEZOSGR4YXJBbFIzUkFSZDVOU2FZdDBnRG1YalRERHVybVY4c2JPLUxPdGMxT21CaXBwU2IyLUFKYjdKZ3N5NVlVSEpsMTZVdzhTNkptdjJmSHN4UEF6RDlZMGtXWWlxeHNyRDE3anNDdVF4SUlrOEkzLTdlQVlnUVVTdEgzZ2hBVlhlalV0NFFqUHV6clh2bDJzTWNVRzVTREwwRVYwbg?oc=5",
+      "timestamp_display": "14/12/2026 (Đóng cửa phiên Mỹ COMEX)",
+      "title": "Đồng USD mạnh lên (DXY +0.39% đạt 105.92 điểm) kết hợp áp lực chốt lời khiến vàng điều chỉnh -1.45%",
+      "summary": "Đà phục hồi của chỉ số US Dollar Index lên 105.92 điểm tạo sức ép định giá trực tiếp lên XAU/USD, đưa giá vàng lùi về $3,689.60/oz (SJC niêm yết 134.59 triệu/lượng).",
+      "category": "Tỷ giá Quốc tế (DXY)",
+      "source": "Yahoo Finance / COMEX Quantitative Attribution",
+      "url": "",
       "direction": "down",
       "direction_label": "Tác động Giảm giá",
       "color_code": "#f43f5e",
@@ -2244,7 +2244,7 @@
       "sjc_change_pct": -0.8,
       "ring_price": 134.71,
       "is_verified_milestone": false,
-      "is_live_news": true
+      "is_live_news": false
     },
     {
       "id": "evt_2026-12-11",
@@ -2312,6 +2312,29 @@
       "sjc_price": 137.42,
       "sjc_change_pct": 0.08,
       "ring_price": 137.72,
+      "is_verified_milestone": false,
+      "is_live_news": true
+    },
+    {
+      "id": "evt_2026-12-08",
+      "date": "2026-12-08",
+      "timestamp_display": "08/12/2026 15:00 GMT+7",
+      "title": "Giá vàng hôm nay 8-12: Vàng thế giới bật tăng hơn 40 USD trong đêm, SJC bán giá 137 triệu/lượng — Giá vàng thế giới hồi phục +0.32% lên $3,797.1/oz (SJC: 137.31 tr/lượng)",
+      "summary": "Ghi nhận lúc 08/12/2026 15:00 GMT+7 từ Tuổi Trẻ. Kết thúc phiên 2026-12-08, giá vàng thế giới (XAU/USD) đóng cửa tại $3,797.10/oz (+0.32%), vàng miếng SJC niêm yết 137.31 triệu/lượng (+0.24%) và Nhẫn 9999 ở mức 137.65 triệu/lượng (DXY 104.74 (+0.10%) | Lợi suất US10Y 5.00% (+0.00%)).",
+      "category": "Tin tức Vàng Việt Nam & Quốc tế",
+      "source": "Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbVd1ZEdsaXVDVldQV0plLUNMVDMzOUFjaWNveDlqVTg4b2FCSlB5UTRLNGlKV0ZydU5ENmJHeXFRaE1RMnVycWpEWWNuMXduTVBob0lzWFMxaHFBWFI1ZzJNRDNvLU9qbVFGLXhRYkVKOVVEVzRXY1hBeERUZFFUeEUzRUxreEdaVWJtWjFHRDBpM3B4YmRyX3pJSFB0ODVDZEZwaFJpWG10bzZLdHJRbmJZVkY1aFhBUS1tdTd1SHViSkdCUTd6NFZ0LURmSU56?oc=5",
+      "direction": "up",
+      "direction_label": "Tác động Tăng giá",
+      "color_code": "#10b981",
+      "impact_level": "low",
+      "impact_label": "Ảnh hưởng Nhỏ",
+      "impact_rank": 1,
+      "xau_price": 3797.1,
+      "xau_change_pct": 0.32,
+      "sjc_price": 137.31,
+      "sjc_change_pct": 0.24,
+      "ring_price": 137.65,
       "is_verified_milestone": false,
       "is_live_news": true
     },
