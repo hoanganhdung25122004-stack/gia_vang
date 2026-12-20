@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-12-20 20:37:57 GMT+7",
-    "updated_date_display": "20/12/2026 20:37",
-    "next_scheduled_update": "21/12/2026 02:30 GMT+7",
+    "updated_at": "2026-12-21 05:39:07 GMT+7",
+    "updated_date_display": "21/12/2026 05:39",
+    "next_scheduled_update": "21/12/2026 11:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 161,
@@ -175,18 +175,18 @@
       "name": "Sức mạnh Đồng Đô la Mỹ (US Dollar Index - DXY)",
       "category": "Tỷ giá Quốc tế",
       "metric_label": "Chỉ số DXY",
-      "metric_value": "106.29 điểm",
-      "change_1d": "+0.23%",
-      "change_30d": "+2.34%",
-      "raw_score": 28.2,
-      "direction": "bearish",
-      "direction_label": "USD mạnh lên -> Kìm hãm đà tăng",
-      "signal": -0.9,
+      "metric_value": "106.44 điểm",
+      "change_1d": "+0.14%",
+      "change_30d": "+2.44%",
+      "raw_score": 28.08,
+      "direction": "neutral",
+      "direction_label": "DXY đi ngang biên độ hẹp",
+      "signal": 0.1,
       "correlation": "-0.78 (Tương quan nghịch trực tiếp)",
-      "explanation": "Chỉ số DXY đang giao dịch quanh mốc 106.29 (+0.23% phiên gần nhất). Giá vàng quốc tế (XAU/USD) được định giá trực tiếp bằng USD; mỗi khi DXY suy yếu 1%, giá vàng thường nhận lực đẩy tự nhiên từ 0.8% - 1.4% nhờ chi phí nắm giữ rẻ hơn với người mua ngoại tệ khác.",
+      "explanation": "Chỉ số DXY đang giao dịch quanh mốc 106.44 (+0.14% phiên gần nhất). Giá vàng quốc tế (XAU/USD) được định giá trực tiếp bằng USD; mỗi khi DXY suy yếu 1%, giá vàng thường nhận lực đẩy tự nhiên từ 0.8% - 1.4% nhờ chi phí nắm giữ rẻ hơn với người mua ngoại tệ khác.",
       "investor_note": "Mốc 100 - 104 của DXY là vùng xoay trục quan trọng đối với xu hướng XAU/USD ngắn hạn.",
       "rank": 3,
-      "weight_pct": 19.6,
+      "weight_pct": 19.5,
       "impact_tier": "Tác động Lớn (Trọng yếu)"
     },
     {
@@ -243,12 +243,12 @@
       "explanation": "Giá dầu thô WTI giao dịch ở mức $80.69/thùng (-1.01% ngày, -3.09% tháng). Năng lượng là đầu vào cốt lõi của lạm phát chi phí đẩy; khi giá năng lượng tăng hoặc neo cao, nhà đầu tư tăng tỷ trọng vàng để bảo toàn sức mua thực tế.",
       "investor_note": "Yếu tố củng cố xu hướng nắm giữ vàng tích sản chống trượt giá tiền tệ trong dài hạn.",
       "rank": 6,
-      "weight_pct": 8.3,
+      "weight_pct": 8.4,
       "impact_tier": "Tác động Bổ trợ / Chu kỳ"
     }
   ],
   "forecast_scenarios": {
-    "CompositeMacroScore": 6.5,
+    "CompositeMacroScore": 26.2,
     "AnnualizedVolatilityPct": 26.59,
     "horizons": {
       "1_week": {
@@ -263,7 +263,7 @@
           {
             "type": "bullish",
             "name": "Kịch bản Tích cực (Bứt phá Theo Tin)",
-            "probability": 42,
+            "probability": 46,
             "expected_change_pct": "+1.2% đến +2.8%",
             "targets": {
               "xau_usd": "$3,722 – 3,781 / oz",
@@ -295,7 +295,7 @@
           {
             "type": "bearish",
             "name": "Kịch bản Thận trọng (Rung lắc / Điều chỉnh)",
-            "probability": 20,
+            "probability": 16,
             "expected_change_pct": "-3.0% đến -1.0%",
             "targets": {
               "xau_usd": "$3,568 – 3,641 / oz",
@@ -322,7 +322,7 @@
           {
             "type": "bullish",
             "name": "Kịch bản Tích cực (Tăng Trưởng Bứt Phá)",
-            "probability": 46,
+            "probability": 49,
             "expected_change_pct": "+2.5% đến +6.0%",
             "targets": {
               "xau_usd": "$3,770 – 3,899 / oz",
@@ -354,7 +354,7 @@
           {
             "type": "bearish",
             "name": "Kịch bản Thận trọng (Điều Chỉnh Kỹ Thuật)",
-            "probability": 20,
+            "probability": 17,
             "expected_change_pct": "-6.0% đến -2.0%",
             "targets": {
               "xau_usd": "$3,457 – 3,604 / oz",
@@ -381,7 +381,7 @@
           {
             "type": "bullish",
             "name": "Kịch bản Tích cực (Xu Hướng Tăng Quý Mới)",
-            "probability": 49,
+            "probability": 52,
             "expected_change_pct": "+4.5% đến +10.5%",
             "targets": {
               "xau_usd": "$3,843 – 4,064 / oz",
@@ -413,7 +413,7 @@
           {
             "type": "bearish",
             "name": "Kịch bản Thận trọng (Điều Chỉnh Sâu Theo Quý)",
-            "probability": 20,
+            "probability": 17,
             "expected_change_pct": "-8.5% đến -3.0%",
             "targets": {
               "xau_usd": "$3,365 – 3,568 / oz",
@@ -440,7 +440,7 @@
           {
             "type": "bullish",
             "name": "Kịch bản Tích cực (Đón Sóng Mùa Vụ Nửa Năm)",
-            "probability": 53,
+            "probability": 56,
             "expected_change_pct": "+7.0% đến +16.0%",
             "targets": {
               "xau_usd": "$3,935 – 4,266 / oz",
@@ -472,7 +472,7 @@
           {
             "type": "bearish",
             "name": "Kịch bản Thận trọng (Chu Kỳ Điều Chỉnh)",
-            "probability": 18,
+            "probability": 15,
             "expected_change_pct": "-10.0% đến -3.0%",
             "targets": {
               "xau_usd": "$3,310 – 3,568 / oz",
@@ -499,7 +499,7 @@
           {
             "type": "bullish",
             "name": "Kịch bản Tích cực (Tăng Trưởng Bứt Phá Năm)",
-            "probability": 59,
+            "probability": 61,
             "expected_change_pct": "+12.0% đến +25.0%",
             "targets": {
               "xau_usd": "$4,119 – 4,597 / oz",
@@ -532,7 +532,7 @@
           {
             "type": "bearish",
             "name": "Kịch bản Thận trọng (Đi Ngang Tích Lũy)",
-            "probability": 14,
+            "probability": 12,
             "expected_change_pct": "-8.0% đến +3.0%",
             "targets": {
               "xau_usd": "$3,384 – 3,788 / oz",
@@ -558,7 +558,7 @@
           {
             "type": "bullish",
             "name": "Kịch bản Tích cực (Siêu Chu Kỳ Tích Sản Vàng)",
-            "probability": 66,
+            "probability": 67,
             "expected_change_pct": "+22.0% đến +48.0%",
             "targets": {
               "xau_usd": "$4,487 – 5,443 / oz",
@@ -591,7 +591,7 @@
           {
             "type": "bearish",
             "name": "Kịch bản Thận trọng (Tăng Trưởng Chậm)",
-            "probability": 11,
+            "probability": 10,
             "expected_change_pct": "-5.0% đến +10.0%",
             "targets": {
               "xau_usd": "$3,494 – 4,046 / oz",
@@ -2068,60 +2068,60 @@
         },
         {
           "date": "2026-12-18",
-          "timestamp": "2026-12-20 13:37:57",
+          "timestamp": "2026-12-20 22:39:07",
           "prices": {
             "xau_usd": 3677.9,
             "sjc": 135.5,
             "ring_9999": 135.3
           },
-          "macro_score": 6.5,
+          "macro_score": 26.2,
           "dominant_driver": "Căng thẳng Địa chính trị & Lực mua Ròng từ Ngân hàng Trung ương",
           "horizons_overview": {
             "1_week": {
               "title": "1 Tuần (7 Ngày)",
-              "bullish_prob": 42,
+              "bullish_prob": 46,
               "base_prob": 38,
-              "bearish_prob": 20,
+              "bearish_prob": 16,
               "bullish_target_xau": "$3,722 – 3,781 / oz",
               "base_target_xau": "$3,648 – 3,722 / oz"
             },
             "1_month": {
               "title": "1 Tháng (30 Ngày)",
-              "bullish_prob": 46,
+              "bullish_prob": 49,
               "base_prob": 34,
-              "bearish_prob": 20,
+              "bearish_prob": 17,
               "bullish_target_xau": "$3,770 – 3,899 / oz",
               "base_target_xau": "$3,623 – 3,770 / oz"
             },
             "3_months": {
               "title": "3 Tháng (1 Quý / 90 Ngày)",
-              "bullish_prob": 49,
+              "bullish_prob": 52,
               "base_prob": 31,
-              "bearish_prob": 20,
+              "bearish_prob": 17,
               "bullish_target_xau": "$3,843 – 4,064 / oz",
               "base_target_xau": "$3,604 – 3,843 / oz"
             },
             "6_months": {
               "title": "6 Tháng (Nửa Năm / 180 Ngày)",
-              "bullish_prob": 53,
+              "bullish_prob": 56,
               "base_prob": 29,
-              "bearish_prob": 18,
+              "bearish_prob": 15,
               "bullish_target_xau": "$3,935 – 4,266 / oz",
               "base_target_xau": "$3,623 – 3,917 / oz"
             },
             "1_year": {
               "title": "1 Năm (12 Tháng / 365 Ngày)",
-              "bullish_prob": 59,
+              "bullish_prob": 61,
               "base_prob": 27,
-              "bearish_prob": 14,
+              "bearish_prob": 12,
               "bullish_target_xau": "$4,119 – 4,597 / oz",
               "base_target_xau": "$3,825 – 4,119 / oz"
             },
             "3_5_years": {
               "title": "3 – 5 Năm (Siêu Chu Kỳ Dài Hạn)",
-              "bullish_prob": 66,
+              "bullish_prob": 67,
               "base_prob": 23,
-              "bearish_prob": 11,
+              "bearish_prob": 10,
               "bullish_target_xau": "$4,487 – 5,443 / oz",
               "base_target_xau": "$4,046 – 4,487 / oz"
             }
@@ -2203,12 +2203,12 @@
     {
       "id": "evt_2026-12-15",
       "date": "2026-12-15",
-      "timestamp_display": "15/12/2026 05:00 GMT+7",
-      "title": "Giá vàng hôm nay 15/12/2026: Giá vàng SJC BTMC BTMH PNJ DOJI, giá nhẫn 9999 và vàng quốc tế — Giá vàng thế giới hồi phục +1.31% lên $3,738.1/oz (SJC: 136.03 tr/lượng)",
-      "summary": "Ghi nhận lúc 15/12/2026 05:00 GMT+7 từ Báo Nghệ An. Kết thúc phiên 2026-12-15, giá vàng thế giới (XAU/USD) đóng cửa tại $3,738.10/oz (+1.31%), vàng miếng SJC niêm yết 136.03 triệu/lượng (+1.07%) và Nhẫn 9999 ở mức 136.08 triệu/lượng (DXY 105.72 (-0.19%) | Lợi suất US10Y 4.84% (-0.41%)).",
+      "timestamp_display": "15/12/2026 07:18 GMT+7",
+      "title": "Giá vàng hôm nay 15-12: Vàng thế giới đảo chiều giảm sâu, SJC giảm 500.000 đồng/lượng — Giá vàng thế giới hồi phục +1.31% lên $3,738.1/oz (SJC: 136.03 tr/lượng)",
+      "summary": "Ghi nhận lúc 15/12/2026 07:18 GMT+7 từ Báo Tuổi Trẻ. Kết thúc phiên 2026-12-15, giá vàng thế giới (XAU/USD) đóng cửa tại $3,738.10/oz (+1.31%), vàng miếng SJC niêm yết 136.03 triệu/lượng (+1.07%) và Nhẫn 9999 ở mức 136.08 triệu/lượng (DXY 105.72 (-0.19%) | Lợi suất US10Y 4.84% (-0.41%)).",
       "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Nghệ An",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUJES3k0TU1ObEJkRkVhdG9jYWg5NkZzbUR4SzJQQjdROTE5WXg3Q3M5LXhjTGhSQkRlUTc4THE5TGt5NUxGUmtneXk0a0dVVmh6WHp6WTRVUUd3bjVkbmdFT3U2LVRMN0YzWE4td1lPM19UaElFQ3VnXzVqS1pQS3NaVi1YMVpBSUtfRHlsODlnMUtoNXNxQ19qTHBXYk9yY3kwUnBPa1FoYjRpbF8zMjVSTGpwVGlzZXhjNlBqXzRhQQ?oc=5",
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlZJYWtnOFVuaDVHcnc0VEJlbXhHaVlTdGhuMVhFeGpxUlpLZlBPNHpLZjlRLUE3VXVjeDNMd2ViSjZVQzVpOFF0SDhGTW54cnV4MkxiYmFGenMxbGlTWjhQSU9LLVpNUnhkSXVjYlBSRU5DYUdyS09Ta25GLTJPVkh1N2RNMVphTWMxMFowWkFjYjdlazZOQ0xpYXNLazRBNHRISEs1QU4wamVMTEw5YkVNU0NfV2s2a3E4TzI2akZjQQ?oc=5",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
