@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-12-26 06:29:40 GMT+7",
-    "updated_date_display": "26/12/2026 06:29",
-    "next_scheduled_update": "26/12/2026 12:30 GMT+7",
+    "updated_at": "2026-12-26 14:34:58 GMT+7",
+    "updated_date_display": "26/12/2026 14:34",
+    "next_scheduled_update": "26/12/2026 20:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 163,
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-12-24",
-          "timestamp": "2026-12-25 23:29:40",
+          "timestamp": "2026-12-26 07:34:58",
           "prices": {
             "xau_usd": 3646.7,
             "sjc": 135.5,
@@ -2180,12 +2180,12 @@
     {
       "id": "evt_2026-12-22",
       "date": "2026-12-22",
-      "timestamp_display": "22/12/2026 14:43 GMT+7",
-      "title": "Giá vàng 9999 hôm nay chiều 22/12/2026: Bảng giá vàng 9999, vàng nhẫn BTMC, BTMC, DOJI — Áp lực điều chỉnh kéo giá vàng giảm -0.79% về $3,607.3/oz (SJC: 134.02 tr/lượng)",
-      "summary": "Ghi nhận lúc 22/12/2026 14:43 GMT+7 từ Báo Lâm Đồng. Kết thúc phiên 2026-12-22, giá vàng thế giới (XAU/USD) đóng cửa tại $3,607.30/oz (-0.79%), vàng miếng SJC niêm yết 134.02 triệu/lượng (-0.33%) và Nhẫn 9999 ở mức 133.99 triệu/lượng (DXY 106.11 (-0.05%) | Lợi suất US10Y 5.01% (+0.00%)).",
+      "timestamp_display": "22/12/2026 05:30 GMT+7",
+      "title": "Giá vàng hôm nay (22-12): Giá vàng thế giới giảm — Áp lực điều chỉnh kéo giá vàng giảm -0.79% về $3,607.3/oz (SJC: 134.02 tr/lượng)",
+      "summary": "Ghi nhận lúc 22/12/2026 05:30 GMT+7 từ Báo Quân đội nhân dân. Kết thúc phiên 2026-12-22, giá vàng thế giới (XAU/USD) đóng cửa tại $3,607.30/oz (-0.79%), vàng miếng SJC niêm yết 134.02 triệu/lượng (-0.33%) và Nhẫn 9999 ở mức 133.99 triệu/lượng (DXY 106.11 (-0.05%) | Lợi suất US10Y 5.01% (+0.00%)).",
       "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Lâm Đồng",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWU14RFhvZXdBQ3lacHhJcENxRU5lMDNSMkVJcXdnUDZ6eXo4cnZkLTgzd3RVaGVDOWo5YWpOQ2lxaVVXQXEyUThsN2VOSjRIUW1zakN3SUtOWFVnUXJETldqRFNmMDhybEZUazNVSXc4RkgyekJYWktlZTlMSTRwQXFLZkQ0MHcyWXlSRU9KTUxSYzJXeXNpOVpDdFdUcFo4UGptMDhSRjlaZnRHRjNIWjR4TGl4Q1E?oc=5",
+      "source": "Báo Quân đội nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQV8yLURRa1dCWUxmV0QyUkJaMkVldVIySTVYT09hN3FON01xM1oyWXFpeUxONUg2R0J3YlpibXFqVzExdTFNOXFTYVpJbm1OQ3FfWTcxOXk1bUJQOHlyaWNaNkp4RVhELVBYWjRtNHhxa25LMVFfa2hNYjJhb0pkRUdpbnpzVFhIcWxRWTNkY3Y1RXc?oc=5",
       "direction": "down",
       "direction_label": "Tác động Giảm giá",
       "color_code": "#f43f5e",
@@ -2295,12 +2295,12 @@
     {
       "id": "evt_2026-12-15",
       "date": "2026-12-15",
-      "timestamp_display": "15/12/2026 (Đóng cửa phiên Mỹ COMEX)",
-      "title": "Lực mua kỹ thuật & nhu cầu tích trữ đẩy giá vàng thế giới tăng +1.31% lên mốc $3,738.1/oz (SJC: 137.14 tr/lượng)",
-      "summary": "Lực cầu bắt đáy và mua ròng từ các quỹ định lượng giúp giá vàng tăng từ vùng đáy $3,673.3 lên đóng cửa tại $3,738.10/oz; vàng nhẫn 9999 giao dịch ở mức 137.44 triệu/lượng.",
-      "category": "Dòng tiền & Động lượng Kỹ thuật",
-      "source": "Yahoo Finance / COMEX Quantitative Attribution",
-      "url": "",
+      "timestamp_display": "15/12/2026 15:00 GMT+7",
+      "title": "Giá vàng hôm nay 15-12: Vàng thế giới đảo chiều giảm sâu, SJC giảm 500.000 đồng/lượng — Giá vàng thế giới hồi phục +1.31% lên $3,738.1/oz (SJC: 137.14 tr/lượng)",
+      "summary": "Ghi nhận lúc 15/12/2026 15:00 GMT+7 từ Báo Tuổi Trẻ. Kết thúc phiên 2026-12-15, giá vàng thế giới (XAU/USD) đóng cửa tại $3,738.10/oz (+1.31%), vàng miếng SJC niêm yết 137.14 triệu/lượng (+1.05%) và Nhẫn 9999 ở mức 137.44 triệu/lượng (DXY 105.72 (-0.19%) | Lợi suất US10Y 4.84% (-0.41%)).",
+      "category": "Tin tức Vàng Việt Nam & Quốc tế",
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlZJYWtnOFVuaDVHcnc0VEJlbXhHaVlTdGhuMVhFeGpxUlpLZlBPNHpLZjlRLUE3VXVjeDNMd2ViSjZVQzVpOFF0SDhGTW54cnV4MkxiYmFGenMxbGlTWjhQSU9LLVpNUnhkSXVjYlBSRU5DYUdyS09Ta25GLTJPVkh1N2RNMVphTWMxMFowWkFjYjdlazZOQ0xpYXNLazRBNHRISEs1QU4wamVMTEw5YkVNU0NfV2s2a3E4TzI2akZjQQ?oc=5",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
@@ -2313,7 +2313,7 @@
       "sjc_change_pct": 1.05,
       "ring_price": 137.44,
       "is_verified_milestone": false,
-      "is_live_news": false
+      "is_live_news": true
     },
     {
       "id": "evt_2026-12-14",
