@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-12-26 14:34:58 GMT+7",
-    "updated_date_display": "26/12/2026 14:34",
-    "next_scheduled_update": "26/12/2026 20:30 GMT+7",
+    "updated_at": "2026-12-27 01:15:18 GMT+7",
+    "updated_date_display": "27/12/2026 01:15",
+    "next_scheduled_update": "27/12/2026 07:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 163,
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-12-24",
-          "timestamp": "2026-12-26 07:34:58",
+          "timestamp": "2026-12-26 18:15:18",
           "prices": {
             "xau_usd": 3646.7,
             "sjc": 135.5,
@@ -2249,12 +2249,12 @@
     {
       "id": "evt_2026-12-17",
       "date": "2026-12-17",
-      "timestamp_display": "17/12/2026 15:00 GMT+7",
-      "title": "Giá vàng hôm nay 18/12: Trong nước, thế giới đồng loạt tăng mạnh — Giá vàng thế giới hồi phục +2.63% lên $3,734.6/oz (SJC: 137.38 tr/lượng)",
-      "summary": "Ghi nhận lúc 17/12/2026 15:00 GMT+7 từ Báo Nhân Dân điện tử. Kết thúc phiên 2026-12-17, giá vàng thế giới (XAU/USD) đóng cửa tại $3,734.60/oz (+2.63%), vàng miếng SJC niêm yết 137.38 triệu/lượng (+2.40%) và Nhẫn 9999 ở mức 137.56 triệu/lượng (DXY 106.05 (-0.53%) | Lợi suất US10Y 4.97% (+1.64%)).",
-      "category": "Tin tức Vàng Việt Nam & Quốc tế",
-      "source": "Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGt1N09SN21HMTlxZ1QyVEM5NUpwcDJnaE8wM3pOanN2M2d6QkRwNXRwOFBZV3FzUHZ1RkY3UGVnN184NkZoaXo2OVEtQVVZLTBkalcyLWdvX3M5U2Z4aEl6VFhlZWVkbWZXM0lhZHhzUW1YNTJTMXpqNm40cWF2ZVFOblIwM1FXQTBNSHk4OTdUN2IyMHg1TlVoQkVLZw?oc=5",
+      "timestamp_display": "17/12/2026 (Đóng cửa phiên Mỹ COMEX)",
+      "title": "Chỉ số đồng USD (DXY) suy yếu (-0.53% về 106.05 điểm), hỗ trợ giá vàng bứt phá +2.63%",
+      "summary": "Đồng bạc xanh hạ nhiệt về 106.05 điểm giúp vàng trở nên rẻ hơn đối với nhà đầu tư nắm giữ các ngoại tệ khác, kéo giá vàng SJC trong nước lên 137.38 triệu/lượng. Cùng phiên, giá dầu thô WTI biến động +4.05% ($81.51/thùng).",
+      "category": "Tỷ giá Quốc tế (DXY)",
+      "source": "Yahoo Finance / COMEX Quantitative Attribution",
+      "url": "",
       "direction": "up",
       "direction_label": "Tác động Tăng giá",
       "color_code": "#10b981",
@@ -2267,7 +2267,7 @@
       "sjc_change_pct": 2.4,
       "ring_price": 137.56,
       "is_verified_milestone": false,
-      "is_live_news": true
+      "is_live_news": false
     },
     {
       "id": "evt_2026-12-16",
