@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated_at": "2026-12-28 01:32:34 GMT+7",
-    "updated_date_display": "28/12/2026 01:32",
-    "next_scheduled_update": "28/12/2026 07:30 GMT+7",
+    "updated_at": "2026-12-28 06:06:00 GMT+7",
+    "updated_date_display": "28/12/2026 06:06",
+    "next_scheduled_update": "28/12/2026 12:30 GMT+7",
     "update_frequency": "Tự động 4 lần/ngày (mỗi 6 giờ) hoặc cập nhật trực tiếp theo thời gian thực",
     "total_trading_days": 1258,
     "total_events_tracked": 163,
@@ -2068,7 +2068,7 @@
         },
         {
           "date": "2026-12-24",
-          "timestamp": "2026-12-27 18:32:34",
+          "timestamp": "2026-12-27 23:06:00",
           "prices": {
             "xau_usd": 3651.5,
             "sjc": 135.5,
